@@ -34,6 +34,8 @@ entities:
     components:
     - type: MetaData
       name: grid
+    - type: BecomesStation
+      id: simplesupermatter
     - type: Transform
       pos: -0.515625,-0.46875
       parent: 1

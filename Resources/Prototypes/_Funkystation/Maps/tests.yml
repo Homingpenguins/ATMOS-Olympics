@@ -50,7 +50,7 @@
 - type: gameMap
   id: kaboom2
   mapName: Test 4 - Fused Maxcap
-  mapPath: /Maps/_Funkystation/Atmos/kaboom.yml
+  mapPath: /Maps/_Funkystation/Atmos/kaboom2.yml
   minPlayers: 0
   stations:
     kaboom2:
